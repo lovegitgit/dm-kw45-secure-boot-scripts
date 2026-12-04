@@ -1,0 +1,12 @@
+# Copyright 2024-2025 NXP
+#
+# SPDX-License-Identifier: BSD-3-Clause
+
+# ===========================  Fault Analysis Mode Configuration for kw45b41z5  ===========================
+
+family: kw45b41z5
+revision: latest
+outputImageAuthenticationType: signed
+masterBootOutputFile: ../workspace/bootable_images/OEM_Return_Signed_kw45b41z5.xip
+certBlock: ../workspace/keys/ROT1_cert_block.bin
+signer: type=file;file_path=../workspace/keys/ROT1_p384.pem

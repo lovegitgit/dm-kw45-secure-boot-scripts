@@ -5,9 +5,9 @@
 family: kw45b41z8  # [Required], MCU family name
 outputImageExecutionTarget: xip  # [Required], Application target; Definition if application is Execute in Place(XiP) or loaded to RAM during reset sequence; Possible options: ['xip', 'load-to-ram']
 outputImageAuthenticationType: Signed  # [Required], Type of boot image authentication; Specification of final master boot image authentication; Possible options:['plain', 'crc', 'signed', 'signed-encrypted', 'signed-nxp']
-masterBootOutputFile: ../workspace/bootable_images/app_maincore_signed.xip  # [Required], Master Boot Image name; The file for Master Boot Image result file.
-inputImageFile: ../lpuart_interrupt_transfer.bin  # [Required], Plain application image; The input application image to by modified to Master Boot Image.
-outputImageExecutionAddress: 0x00000000  # [Required], Loading address of application; Application loading address in RAM if not XiP, otherwise address of load in XiP.
+masterBootOutputFile: ../workspace/bootable_images/app_maincore_signed.bin  # [Required], Master Boot Image name; The file for Master Boot Image result file.
+inputImageFile: ../freertos_hello.bin  # [Required], Plain application image; The input application image to by modified to Master Boot Image.
+outputImageExecutionAddress: 0x30005000  # [Required], Loading address of application; Application loading address in RAM if not XiP, otherwise address of load in XiP.
 firmwareVersion: 0x0  # [Optional], Firmware version; Version of application image firmware.
 
 # ======================================================================================================================

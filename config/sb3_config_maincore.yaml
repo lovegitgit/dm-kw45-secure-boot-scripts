@@ -52,15 +52,15 @@ commands:
       value: 0
       counterId: secure
 
-  # Erase flash for the image 0
-  - erase:
-      address: 0
-      size: '0xfa000'
 
   # Erase the flash and write the application
   - load:
-      address: 0
-      file: ../workspace/bootable_images/app_maincore_signed.xip
+      address: 0x30005000
+      file: ../workspace/bootable_images/app_maincore_signed.bin
+
+  # Execute from Secure SRAM vector table base (0x30005000)
+  - execute:
+      address: 0x30005000
 
 
 # ALL SUPPORTED SB COMMANDS:
